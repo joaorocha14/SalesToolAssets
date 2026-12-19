@@ -1,0 +1,12 @@
+# Credits
+
+Some models in this repository are adapted (repainted, cut, scaled to metres, compressed) from Sketchfab models
+licensed under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/).
+
+| File | Source model | Author |
+|---|---|---|
+| Tractor_DAF_XF.glb | low_poly_daf_xf105 | Alvin.Woodly |
+| Tractor_DAF_CF.glb | truck_daf_cf_75.310 | Max |
+| Tractor_Scania_S.glb | scania_s730_2-axle_2016 | Asadawut.Kaewma |
+| Tractor_Scania_R.glb | scania_truck | PAndras |
+| Tractor_Volvo.glb, Tractor_default.glb, Rigid_default.glb | Volvo FH | Rick_modding |
