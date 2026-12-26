@@ -13,3 +13,4 @@ licensed under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecomm
 | Tractor_Renault_T.glb | Truck Renalt T Series | LuizZed36 |
 | Tractor_MAN_TGX.glb | MAN TGX 2010 V8 - High-Detail Semi-Truck | DevPoly3D |
 | Tractor_Iveco_SWay.glb | Iveco S-Way | Nieve5677 |
+| Tractor_Mercedes_Actros.glb | Mercedes Actros 2018 (cab; chassis and wheels rebuilt) | Hoshang_azad |
