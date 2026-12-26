@@ -10,3 +10,5 @@ licensed under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecomm
 | Tractor_Scania_S.glb | scania_s730_2-axle_2016 | Asadawut.Kaewma |
 | Tractor_Scania_R.glb | scania_truck | PAndras |
 | Tractor_Volvo.glb, Tractor_default.glb, Rigid_default.glb | Volvo FH | Rick_modding |
+| Tractor_Renault_T.glb | Truck Renalt T Series | LuizZed36 |
+| Tractor_MAN_TGX.glb | MAN TGX 2010 V8 - High-Detail Semi-Truck | DevPoly3D |
